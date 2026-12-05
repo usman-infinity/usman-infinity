@@ -51,6 +51,20 @@ The study evaluates one-hour-ahead forecasting of CAMS-derived PM2.5 and PM10 ac
 - **Deep Learning-Based Spatiotemporal Rainfall Forecasting over Pakistan** — developing models using satellite precipitation data.
 - **Robotic Perception of Suddenly Appearing Obstacles** — studying real-time perception limitations and collision-avoidance implications.
 
+## Current Research & Ongoing Work
+
+**Extending FROA-Drive to Address Its Stated Limitations**
+
+_This project is ongoing research and methodology development. It does not claim implementation or experimental results beyond the original FROA-Drive work._
+
+- Investigating whether longitudinal-only trajectory correction can be extended to lateral path corrections and alternative driving actions.
+- Exploring training-data scaling and cross-dataset generalization.
+- Planning fair LoRA/DPO baseline comparisons and the evaluation of AUROC, AUPRC, and recall.
+- Improving decision-gate calibration through cross-validation and potentially risk-controlled methods.
+- Preserving the exact original model output as the fallback.
+
+SimLingo and language-action alignment are included as exploratory research directions for future investigation.
+
 ## Selected technical work
 
 | Project | Focus |
@@ -65,7 +79,7 @@ The study evaluates one-hour-ahead forecasting of CAMS-derived PM2.5 and PM10 ac
 Python · R · C++ · SQL · Data Structures
 
 **Machine Learning**  
-scikit-learn · PyTorch · TensorFlow · CNNs · LSTMs · Time-Series Modelling
+s cikit-learn · PyTorch · TensorFlow · CNNs · LSTMs · Time-Series Modelling
 
 **Data Science**  
 NumPy · Pandas · Data Cleaning · EDA · Statistical Analysis · Visualization · Excel
