@@ -2,7 +2,7 @@
 
 ### Scientific Machine Learning · Environmental AI · Applied Mathematics · Data Science
 
-**Data Science undergraduate · Researcher · Aspiring Scientific ML Engineer**
+**BS Mathematics with Data Science student · Researcher · Aspiring Scientific ML Engineer**
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--8802--3702-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-8802-3702)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Usman_Farid-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/usman-farid-31bb84376)
@@ -17,60 +17,73 @@ Sahiwal, Punjab, Pakistan · [usmaniainfinity@gmail.com](mailto:usmaniainfinity@
 
 ## About
 
-I am a BS Mathematics with Data Science undergraduate at COMSATS University Islamabad, Sahiwal Campus. My work connects applied mathematics, environmental data, machine learning, and deep learning to develop reliable computational research.
+I am a 5th-semester BS Mathematics with Data Science student at COMSATS University Islamabad, Sahiwal Campus, Pakistan. My work connects applied mathematics, environmental data, machine learning, and deep learning through reproducible experimental research.
 
-I am particularly interested in **scientific machine learning, air-quality forecasting, explainable AI, time-series modelling, and reproducible research**.
+I am particularly interested in **scientific machine learning, environmental AI, air-quality forecasting, explainable AI, time-series modelling, robotic perception, and reproducible research**.
 
-## Research identity
+## Research Identity
 
 ```text
 Applied Mathematics → Environmental Data → Machine Learning
                          ↓
-       Explainability · Reproducibility · Scientific Evaluation
+Explainability · Reproducibility · Scientific Evaluation
 ```
 
-## Published research
+## Published Research
 
-### Short-Horizon Forecasting of CAMS-Derived PM2.5 and PM10 across Ten Pakistani Cities
+### Short-Horizon Forecasting of CAMS-Derived PM2.5 and PM10 across Ten Pakistani Cities: A Leakage-Free Benchmarking and Explainability Study
 
-**A Leakage-Free Benchmarking and Explainability Study**
-
-Usman Farid and Fakhar Mustafa · *Journal of Environmental Science and Health, Part A* · *W category According to HEC 2026*  
-Published online: 25 November 2026
+**Authors:** Usman Farid (first author) and Fakhar Mustafa  
+**Journal:** Journal of Environmental Science and Health, Part A  
+**DOI:** https://doi.org/10.1080/10934529.2026.2764713  
+**Status:** Published online, 25 November 2026
 
 [![DOI](https://img.shields.io/badge/DOI-10.1080%2F10934529.2026.2764713-CC5533?style=flat-square)](https://doi.org/10.1080/10934529.2026.2764713)
 [![Reproducibility](https://img.shields.io/badge/Repository-Reproducibility_Package-181717?style=flat-square&logo=github)](https://github.com/usman-infinity/short-horizon-cams-pm25-pm10-pakistan-10-cities)
 
-The study evaluates one-hour-ahead forecasting of CAMS-derived PM2.5 and PM10 across ten Pakistani cities using 21,840 hourly records. The work compares persistence, seasonal-naive, SARIMA, Ridge autoregression, Random Forest, gradient boosting, and MLP models using chronological splits and matched test origins. It reports a 24.7% PM2.5 RMSE reduction and a 22.9% PM10 RMSE reduction for Ridge autoregression relative to persistence, and applies exact linear SHAP decomposition to meteorological predictors.
+The study evaluates one-hour-ahead forecasting of CAMS-derived PM2.5 and PM10 across ten Pakistani cities using 21,840 hourly records. It compares persistence, seasonal-naive, SARIMA, Ridge, tree-based, MLP, and hybrid deep-learning approaches with leakage-controlled evaluation and explainability analysis.
 
 > **Scope:** CAMS-derived estimates, not ground-station observations.
 
-## Ongoing research
+## Manuscripts and Ongoing Work
 
-- **Reanalysis-Based Uncertainty-Aware Next-Hour PM2.5 Warning Calibration for Lahore, Pakistan** — manuscript submitted to *Atmospheric Environment Q1 Journal*.
-- **Robotic Perception of Suddenly Appearing Obstacles** — studying real-time perception limitations and collision-avoidance implications.
+### Submitted Manuscripts
 
-## Current Research & Ongoing Work
+- **Reanalysis-Based Uncertainty-Aware Next-Hour PM2.5 Warning Calibration for Lahore, Pakistan** — manuscript submitted for peer review to *Atmospheric Environment*.
+
+> HEC journal-category claims should be based on the official HJRS record for the relevant recognition period. No HEC W-category claim is made here without a verifiable journal-specific record.
+
+### Research in Preparation
+
+- Manuscript work beyond the submitted title above is not listed until its title, authors, journal, or preprint status can be verified.
+
+## Research Interests and Ongoing Development
+
+### Autonomous-Driving Methodology
 
 **Extending FROA-Drive to Address Its Stated Limitations**
 
-_This project is ongoing research and methodology development. It does not claim implementation or experimental results beyond the original FROA-Drive work._
+*Ongoing methodology research; this is not a separate completed implementation or experimental result beyond the original FROA-Drive work.*
 
 - Investigating whether longitudinal-only trajectory correction can be extended to lateral path corrections and alternative driving actions.
 - Exploring training-data scaling and cross-dataset generalization.
-- Planning fair LoRA/DPO baseline comparisons and the evaluation of AUROC, AUPRC, and recall.
+- Planning fair LoRA/DPO baseline comparisons and evaluating AUROC, AUPRC, and recall.
 - Improving decision-gate calibration through cross-validation and potentially risk-controlled methods.
 - Preserving the exact original model output as the fallback.
 
-SimLingo and language-action alignment are included as exploratory research directions for future investigation.
+SimLingo and language-action alignment remain exploratory future research directions.
 
-## Technical toolkit
+### Robotic Perception of Suddenly Appearing Obstacles
+
+This is a **future research direction** in robotic perception, real-time obstacle detection, and collision-avoidance planning. No verifiable project repository or research document has been identified, so it is not presented here as an ongoing implementation or completed study.
+
+## Technical Toolkit
 
 **Programming**  
 Python · R · C++ · SQL · Data Structures
 
 **Machine Learning**  
-s cikit-learn · PyTorch · TensorFlow · CNNs · LSTMs · Time-Series Modelling
+scikit-learn · PyTorch · TensorFlow · CNNs · LSTMs · Time-Series Modelling
 
 **Data Science**  
 NumPy · Pandas · Data Cleaning · EDA · Statistical Analysis · Visualization · Excel
@@ -78,42 +91,42 @@ NumPy · Pandas · Data Cleaning · EDA · Statistical Analysis · Visualization
 **Computer Vision**  
 OpenCV · Image Processing · Segmentation · YOLO · Transfer Learning
 
-**Research & Engineering**  
+**Research and Engineering**  
 Explainable AI · Experimental Design · Model Evaluation · Reproducible Research · Git · GitHub
 
 ## Education
 
-**BS Mathematics with Data Science** · 2024–2028  
+**BS Mathematics with Data Science**  
 COMSATS University Islamabad, Sahiwal Campus, Pakistan  
-Undergraduate Final Year
+5th semester
 
 **Intermediate** · 2022–2024 — KIPS College, Okara  
 **Matriculation** · 2021–2022 — Government High School Shareen, Okara
 
-## Leadership & recognition
+## Leadership and Recognition
 
 - Academic & Research Lead, DATUM Society Student Council, 2026–27
 - Team Head, Bachelor’s Research Team, DATUM Society
 - Second Position, Business Gala Season 5 — Vastora Store
 - Certificate of Excellence, Outstanding Academic Performance — KIPS College, April 2024
 
-## Selected learning
+## Selected Learning
 
 - Explainable Artificial Intelligence (XAI) Concepts — DataCamp
 - Retrieval Augmented Generation (RAG) with LangChain — DataCamp
 - Understanding Machine Learning — DataCamp
 - Understanding Data Science — DataCamp
 
-## Research collaboration
+## Research Collaboration
 
-I welcome opportunities involving scientific machine learning, environmental modelling, applied mathematics, air-quality research, time-series forecasting, and explainable, reproducible AI.
+I welcome opportunities involving scientific machine learning, environmental modelling, applied mathematics, air-quality research, time-series forecasting, robotic perception, and explainable, reproducible AI.
 
 ## Profiles
 
 [![GitHub](https://img.shields.io/badge/GitHub-usman--infinity-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/usman-infinity)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Usman_Farid-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/usman-farid-31bb84376)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--8802--3702-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-8802-3702)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=yQtvMzEAAAAJ&hl=en)
+[![Google_Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=yQtvMzEAAAAJ&hl=en)
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-Usman_Farid-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Usman-Farid?ev=hdr_xprf)
 
 **Languages:** Urdu · English · Chinese
