@@ -42,6 +42,14 @@ The study evaluates one-hour-ahead forecasting of CAMS-derived PM2.5 and PM10 ac
 
 > **Scope:** CAMS-derived estimates, not ground-station observations.
 
+## Selected Projects
+
+### [BayesHydro-Indus](https://github.com/usman-infinity/BayesHydro-Indus)
+
+A reproducible research scaffold for uncertainty-aware flood and salinity risk analysis across four hydro-meteorological nodes in Punjab, Pakistan. The project combines Open-Meteo weather and soil-moisture data, directed graph and GRU-based temporal modeling, Monte Carlo dropout uncertainty estimates, calibration metrics, and an interactive Streamlit scenario explorer.
+
+> **Research limitation:** Flood and salinity labels are constructed proxy targets, not independently observed events. Reported metrics evaluate these proxies and are not validated real-world flood or salinity performance. This is a research prototype, not an operational forecasting or warning system.
+
 ## Manuscripts and Ongoing Work
 
 ### Submitted Manuscripts
